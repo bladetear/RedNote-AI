@@ -1,0 +1,7 @@
+<resources>
+    <color name="red_primary">#CC0000</color>
+    <color name="red_dark">#8B0000</color>
+    <color name="red_light">#FF2D55</color>
+    <color name="white">#FFFFFF</color>
+    <color name="background">#FFF5F5F5</color>
+</resources>

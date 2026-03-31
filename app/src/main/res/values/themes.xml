@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.XiaohongshuAI" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#CC0000</item>
+        <item name="colorPrimaryVariant">#8B0000</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#FF2D55</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="android:statusBarColor">#CC0000</item>
+    </style>
+</resources>

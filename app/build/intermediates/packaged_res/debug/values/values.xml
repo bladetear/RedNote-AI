@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FFF5F5F5</color>
+    <color name="red_dark">#8B0000</color>
+    <color name="red_light">#FF2D55</color>
+    <color name="red_primary">#CC0000</color>
+    <color name="white">#FFFFFF</color>
+    <dimen name="delete_btn_width">72dp</dimen>
+    <string name="app_name">小红书文案</string>
+    <style name="Theme.XiaohongshuAI" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#CC0000</item>
+        <item name="colorPrimaryVariant">#8B0000</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#FF2D55</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="android:statusBarColor">#CC0000</item>
+    </style>
+</resources>

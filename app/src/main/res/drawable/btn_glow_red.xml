@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 最外层弥散光晕 -->
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="50%"
+                android:startColor="#55FF2D55"
+                android:centerColor="#22FF2D55"
+                android:endColor="#00FF2D55" />
+        </shape>
+    </item>
+    <!-- 中层光晕 -->
+    <item
+        android:left="16dp"
+        android:right="16dp"
+        android:top="16dp"
+        android:bottom="16dp">
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="50%"
+                android:startColor="#AAFF2D55"
+                android:centerColor="#55FF2D55"
+                android:endColor="#00FF2D55" />
+        </shape>
+    </item>
+    <!-- 实心按钮核心 -->
+    <item
+        android:left="32dp"
+        android:right="32dp"
+        android:top="32dp"
+        android:bottom="32dp">
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="50%"
+                android:startColor="#FFFF6B8A"
+                android:endColor="#FFCC0000" />
+        </shape>
+    </item>
+</layer-list>

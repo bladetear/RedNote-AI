@@ -1,0 +1,242 @@
+[
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\drawable_ic_back.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\drawable\\ic_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "com.xiaohongshu.ai.app-merged_res-37:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.xiaohongshu.ai.app-main-39:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\drawable_history_container_bg.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\drawable\\history_container_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\drawable_btn_outline_red.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\drawable\\btn_outline_red.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\drawable_btn_red_rounded.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\drawable\\btn_red_rounded.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "com.xiaohongshu.ai.app-merged_res-37:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.xiaohongshu.ai.app-main-39:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\drawable_btn_glow_red.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\drawable\\btn_glow_red.xml"
+    },
+    {
+        "merged": "com.xiaohongshu.ai.app-merged_res-37:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.xiaohongshu.ai.app-main-39:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\mipmap-mdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\drawable_blob_darkred.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\drawable\\blob_darkred.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\drawable_history_item_bg.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\drawable\\history_item_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\mipmap-hdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\layout_activity_result.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\layout\\activity_result.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\anim_slide_in_left.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\anim\\slide_in_left.xml"
+    },
+    {
+        "merged": "com.xiaohongshu.ai.app-merged_res-37:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.xiaohongshu.ai.app-main-39:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\layout_card_result_item.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\layout\\card_result_item.xml"
+    },
+    {
+        "merged": "com.xiaohongshu.ai.app-merged_res-37:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.xiaohongshu.ai.app-main-39:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.xiaohongshu.ai.app-merged_res-37:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.xiaohongshu.ai.app-main-39:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.xiaohongshu.ai.app-merged_res-37:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.xiaohongshu.ai.app-main-39:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\drawable_dot_red.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\drawable\\dot_red.xml"
+    },
+    {
+        "merged": "com.xiaohongshu.ai.app-merged_res-37:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.xiaohongshu.ai.app-main-39:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\drawable_blob_rose.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\drawable\\blob_rose.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\drawable_frosted_glass.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\drawable\\frosted_glass.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\drawable_btn_white_rounded.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\drawable\\btn_white_rounded.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.xiaohongshu.ai.app-merged_res-37:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.xiaohongshu.ai.app-main-39:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\layout_item_history.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\layout\\item_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\drawable_blob_red.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\drawable\\blob_red.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\drawable_badge_red.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\drawable\\badge_red.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\anim_slide_out_left.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\anim\\slide_out_left.xml"
+    },
+    {
+        "merged": "com.xiaohongshu.ai.app-merged_res-37:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.xiaohongshu.ai.app-main-39:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\drawable_input_bg.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\drawable\\input_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\color_chip_text_selector.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\color\\chip_text_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\anim_slide_out_right.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\anim\\slide_out_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\mipmap-xhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\mipmap-xxxhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.xiaohongshu.ai.app-merged_res-37:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.xiaohongshu.ai.app-main-39:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.xiaohongshu.ai.app-merged_res-37:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.xiaohongshu.ai.app-main-39:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\mipmap-xxhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\drawable_delete_bg.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\drawable\\delete_bg.xml"
+    },
+    {
+        "merged": "com.xiaohongshu.ai.app-merged_res-37:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.xiaohongshu.ai.app-main-39:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\anim_slide_in_right.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\anim\\slide_in_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.xiaohongshu.ai.app-merged_res-37:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.xiaohongshu.ai.app-main-39:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.xiaohongshu.ai.app-merged_res-37:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.xiaohongshu.ai.app-main-39:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\color_chip_background_selector.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\color\\chip_background_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-merged_res-37:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\Tiger\\.gradle\\daemon\\8.11\\com.xiaohongshu.ai.app-main-39:\\drawable\\ic_launcher_background.xml"
+    }
+]

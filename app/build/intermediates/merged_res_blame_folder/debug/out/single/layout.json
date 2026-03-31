@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.xiaohongshu.ai.app-mergeDebugResources-36:/layout/card_result_item.xml",
+        "source": "com.xiaohongshu.ai.app-main-39:/layout/card_result_item.xml"
+    },
+    {
+        "merged": "com.xiaohongshu.ai.app-mergeDebugResources-36:/layout/activity_splash.xml",
+        "source": "com.xiaohongshu.ai.app-main-39:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.xiaohongshu.ai.app-mergeDebugResources-36:/layout/activity_result.xml",
+        "source": "com.xiaohongshu.ai.app-main-39:/layout/activity_result.xml"
+    },
+    {
+        "merged": "com.xiaohongshu.ai.app-mergeDebugResources-36:/layout/item_history.xml",
+        "source": "com.xiaohongshu.ai.app-main-39:/layout/item_history.xml"
+    },
+    {
+        "merged": "com.xiaohongshu.ai.app-mergeDebugResources-36:/layout/activity_main.xml",
+        "source": "com.xiaohongshu.ai.app-main-39:/layout/activity_main.xml"
+    }
+]

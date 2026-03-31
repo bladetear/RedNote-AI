@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1a0000">
+
+    <!-- 流光色块 blob1 -->
+    <FrameLayout
+        android:id="@+id/blob1"
+        android:layout_width="350dp"
+        android:layout_height="350dp"
+        android:layout_gravity="top|start"
+        android:layout_marginTop="-80dp"
+        android:layout_marginStart="-80dp"
+        android:background="@drawable/blob_red"
+        android:alpha="0.75" />
+
+    <!-- 流光色块 blob2 -->
+    <FrameLayout
+        android:id="@+id/blob2"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:layout_gravity="bottom|end"
+        android:layout_marginBottom="-60dp"
+        android:layout_marginEnd="-60dp"
+        android:background="@drawable/blob_darkred"
+        android:alpha="0.8" />
+
+    <!-- 流光色块 blob3 -->
+    <FrameLayout
+        android:id="@+id/blob3"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="120dp"
+        android:background="@drawable/blob_rose"
+        android:alpha="0.6" />
+
+    <!-- 弥散渐变遮罩 -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/frosted_glass"
+        android:alpha="0.55" />
+
+    <!-- 内容区 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="40dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✦"
+            android:textSize="36sp"
+            android:textColor="#FFD0D0"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="小红书"
+            android:textSize="42sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:letterSpacing="0.1"
+            android:fontFamily="sans-serif-medium" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="爆款文案生成器"
+            android:textSize="22sp"
+            android:textColor="#FFCCCC"
+            android:layout_marginTop="4dp"
+            android:letterSpacing="0.05" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="AI 一键生成，标题 · 正文 · 标签"
+            android:textSize="14sp"
+            android:textColor="#CCAAAAAA"
+            android:layout_marginTop="16dp" />
+
+        <Button
+            android:id="@+id/btnStart"
+            android:layout_width="240dp"
+            android:layout_height="240dp"
+            android:layout_marginTop="60dp"
+            android:text="开启创意"
+            android:textSize="20sp"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/btn_glow_red"
+            android:textStyle="bold"
+            android:letterSpacing="0.1"
+            android:elevation="0dp"
+            android:stateListAnimator="@null" />
+
+    </LinearLayout>
+
+</FrameLayout>
